@@ -1,0 +1,27 @@
+/* Stili personalizzati aggiuntivi oltre a Tailwind */
+body {
+    -webkit-tap-highlight-color: transparent;
+}
+
+.pb-safe {
+    padding-bottom: env(safe-area-inset-bottom, 20px);
+}
+
+.nav-btn.active {
+    color: #E3000F;
+}
+
+/* Stili per il contenuto del verbale (Markdown style) */
+#verbaleContent h1 { font-size: 1.5rem; font-weight: bold; margin-bottom: 0.5rem; color: #111827; }
+#verbaleContent h2 { font-size: 1.25rem; font-weight: bold; margin-top: 1rem; margin-bottom: 0.5rem; color: #E3000F; border-bottom: 1px solid #fee2e2; padding-bottom: 2px;}
+#verbaleContent h3 { font-size: 1.1rem; font-weight: bold; margin-top: 0.75rem; margin-bottom: 0.25rem; color: #374151; }
+#verbaleContent p { margin-bottom: 0.75rem; color: #4B5563; line-height: 1.5; }
+#verbaleContent ul { list-style-type: disc; padding-left: 1.5rem; margin-bottom: 0.75rem; color: #4B5563;}
+#verbaleContent ol { list-style-type: decimal; padding-left: 1.5rem; margin-bottom: 0.75rem; color: #4B5563;}
+#verbaleContent li { margin-bottom: 0.25rem; }
+#verbaleContent strong { font-weight: bold; color: #111827; }
+
+/* Table styling per i responsabili */
+#verbaleContent table { width: 100%; border-collapse: collapse; margin-top: 1rem; margin-bottom: 1rem; font-size: 0.875rem; }
+#verbaleContent th { background-color: #f9fafb; font-weight: 600; text-align: left; padding: 0.5rem; border: 1px solid #e5e7eb; }
+#verbaleContent td { padding: 0.5rem; border: 1px solid #e5e7eb; }
